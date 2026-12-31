@@ -146,6 +146,10 @@ section {
     color: #fff;
 }
 
+.header ul li a.active {
+    border-bottom: 2px solid white;
+}
+
 .header ul li:hover {
     /* background: linear-gradient(to bottom, #ffee0000, #00ff409a); */
     background: #000;
@@ -206,7 +210,7 @@ section {
     top: 54%;               /* rada ke tengah secara vertikal */
     right: -50px;             /* geser ke kiri (mendekati tengah kartu) */
     transform: translateY(-50%);
-    width: 550px;           /* dibesarkan dikit dari 300px */
+    width: 500px;           /* dibesarkan dikit dari 300px */
     height: auto;
 }
 

@@ -40,9 +40,15 @@ return [
 
     'achievements' => [
         'label' => 'Achievements',
+        'sub' => [
+            'achievements' => 'Achievements',
+        ],
     ],
 
     'login' => [
         'label' => 'Login',
+        'sub' => [
+            'login' => 'Login',
+        ],
     ],
 ];

@@ -3,12 +3,14 @@
     <div class="header">
         <div class="logo">UKM<b>OLAHRAGA</b></div>
         <ul>
-            <li>
-                <a href="{{ route($menu . ' . ' . array_key_first($data['sub'])) }}"
-                class="{{ request()}}">
-                    {{ $data['label'] }}}}
-                </a>
-            </li>
+            @foreach (config('menu') as $menu => $data)
+                <li>
+                    <a href="{{ route($menu .'.'. array_key_first($data['sub'])) }}"
+                    class="{{ request()}}">
+                        {{ $data['label'] }}
+                    </a>
+                </li>
+            @endforeach
         </ul>
     </div>
 </div>
