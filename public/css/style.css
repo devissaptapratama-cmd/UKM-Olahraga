@@ -1,0 +1,280 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    /* WARNA UKM */
+  --ukm-black: #1a1a1a;
+  --ukm-white: #ffffff;
+  --ukm-surface: #f4f5f6;
+  --ukm-red: #d92b2b;
+  --ukm-gold: #f2c900;
+  --ukm-blue: #1d70b8;
+
+    /* GREEN PALET COMBINATION */
+  --ukm-green: #1e7e34;
+  --pendamping1: #1E7E64;
+  --pendamping2: #387E1E;
+  --tint1: #E8F2EA;
+  --tint2: #D2E5D6;
+}
+
+body {
+    background-color: #deffdb;
+
+}
+
+section {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.layout {
+    width: 90vw;
+    height: 100px;
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    transform: translate(-50%, -50%);
+    background: #00642aa2;
+    border-radius: 25px;
+    border: 1px solid #fff;
+    box-shadow: 10px 10px 25px #00000044, -10px -10px 25px #00000044;
+}
+
+.wrapper {
+    width: 860px;
+    height: 460px;
+    position: absolute;
+    top: 52%;
+    left: 50%;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    transform: translate(-50%, -50%);
+    background: #00642aa2;
+    border-radius: 25px;
+    border: 1px solid #fff;
+    box-shadow: 10px 10px 25px #00000044, -10px -10px 25px #00000044;
+}
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+}
+
+.circle:nth-of-type(1) {
+    width: 200px;
+    height: 200px;
+    left: 150px;
+    bottom: 20px;
+    background: linear-gradient(to bottom, #003a13, #88ffba);
+}
+
+.circle:nth-of-type(2) {
+    width: 200px;
+    height: 200px;
+    right: 260px;
+    bottom: 80px;
+    background: linear-gradient(to bottom, #f10437, #f5c2c2);
+}
+
+.circle:nth-of-type(3) {
+    width: 250px;
+    height: 250px;
+    right: 140px;
+    top: 30px;
+    background: linear-gradient(to bottom, #c8ff00, #f1e4a2);
+}
+
+.circle:nth-of-type(4) {
+    width: 200px;
+    height: 200px;
+    left: 270px;
+    top: 130px;
+    background: linear-gradient(to bottom, #1d70b8, #a500f2);
+}
+
+.header {
+    position: relative;
+    top: 30px;
+    display: flex;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header .logo {
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-left: 60px;
+    /* font-weight: 200; */
+    letter-spacing: 1px;
+}
+
+.logo {
+    font-size: 22px
+}
+
+.header ul {
+    display: flex;
+    position: relative;
+    right: 30px;
+}
+
+.header ul li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 7px 10px;
+    cursor: pointer;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: all 0.8s ease;
+}
+
+.header ul li a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.header ul li:hover {
+    /* background: linear-gradient(to bottom, #ffee0000, #00ff409a); */
+    background: #000;
+    border-radius: 50px;
+    box-shadow: 6px 6px 15px #0000002b;
+}
+
+.login_btn {
+    background-color: #000;
+    border-radius: 50px;
+    box-shadow: 6px 6px 15px #0000002b;
+}
+
+.section1 {
+    position: absolute;
+    top: 150px;
+    left: 70px;
+    color: #fff;
+    width: 400px;
+}
+
+.section1 h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.section1 h3 {
+    font-size: 17px;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.section1 p {
+    font: size 10px;
+    font-weight: 300;
+    line-height: 20px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.section1 button {
+    border: 0;
+    outline: 0;
+    background: #000;
+    color: #fff;
+    padding: 10px 30px;
+    border-radius: 25px;
+    font-weight: 400;
+    font-size: 12px;
+    cursor: pointer;
+    margin-left: 70px;
+}
+
+.section2 {
+    position: absolute;
+    top: 54%;               /* rada ke tengah secara vertikal */
+    right: -50px;             /* geser ke kiri (mendekati tengah kartu) */
+    transform: translateY(-50%);
+    width: 550px;           /* dibesarkan dikit dari 300px */
+    height: auto;
+}
+
+.section2 img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    transform: scale(1.28); /* naikkan tipis dari 1.2 biar makin tegas */
+}
+
+/* ===== TAMPILAN HP & TABLET ===== */
+@media (max-width: 900px) {
+  body {
+    padding: 16px;
+    overflow-x: hidden;
+  }
+
+  .circle { display: none; }
+
+  .wrapper {
+    position: static;
+    transform: none;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto;
+    padding: 24px 16px 32px;
+  }
+
+  .header {
+    top: 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .header .logo { margin-left: 0; }
+
+  .header ul {
+    position: static;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .header ul li { padding: 7px 12px; }
+
+  .section1 {
+    position: static;
+    width: 100%;
+    margin-top: 32px;
+    text-align: center;
+  }
+
+  .section1 h2 { font-size: 28px; }
+
+  .section1 button { margin-left: 0; }
+
+  .section2 {
+    position: static;
+    transform: none;
+    width: 100%;
+    max-width: 320px;
+    margin: 24px auto 0;
+  }
+
+  .section2 img {
+    display: block;
+    transform: none;
+  }
+}
