@@ -62,6 +62,15 @@ section {
     box-shadow: 10px 10px 25px #00000044, -10px -10px 25px #00000044;
 }
 
+.konten {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5vh;
+    color: var(--tint1);
+}
+
 .circle {
     position: absolute;
     border-radius: 50%;

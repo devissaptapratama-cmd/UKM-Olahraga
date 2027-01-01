@@ -1,4 +1,7 @@
 <x-layout>
-    <h2>Slogan Kami</h2>
-    <p>Isi slogan di sini.</p>
+    <div class="konten">
+        <h2>Salam</h2>
+        <h3>SALAM OLAHRAGA</h3>
+        <p>JAYA</p>
+    </div>
 </x-layout>
